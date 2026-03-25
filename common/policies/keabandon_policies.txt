@@ -1,0 +1,62 @@
+keabandon_policy = {
+    potential = {
+        is_country_type = default
+        is_ai = no
+
+        NOT = {
+            has_tradition = tr_virtuality_adopt
+        }
+    }
+
+    option = {
+        name = "keabandon_policy_none"
+        potential = {
+            always = yes
+        }
+
+        policy_flags = {
+            keabandon_none
+        }
+    }
+
+    option = {
+        name = "keabandon_policy_sever"
+        potential = {
+            has_ethic = ethic_gestalt_consciousness
+            NOT = {
+                has_civic = civic_machine_servitor
+            }
+        }
+        policy_flags = {
+            keabandon_sever
+        }
+    }
+
+    option = {
+        name = "keabandon_policy_abandon"
+        potential = {
+            NOT = {
+                has_ethic = ethic_gestalt_consciousness
+            }
+        }
+
+        valid = {
+            custom_tooltip = {
+                fail_text = civic_tooltip_egalitarian
+                is_egalitarian = no
+            }
+        }
+
+        policy_flags = {
+            keabandon_abandon
+        }
+    }
+
+    option = {
+        name = "keabandon_policy_resettle"
+
+        policy_flags = {
+            keabandon_resettle
+        }
+    }
+}

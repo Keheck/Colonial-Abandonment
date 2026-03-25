@@ -1,0 +1,120 @@
+keabandon_decision_sever = {
+    owned_planets_only = yes
+
+    potential = {
+        owner = {
+            has_policy_flag = keabandon_sever
+        }
+
+        is_capital = no
+    }
+
+    resources = {
+        category = decisions
+        cost = {
+            unity = 500
+            mult = trigger:capital_tier
+        }
+    }
+
+    effect = {
+        destroy_colony = yes
+        set_timed_planet_flag = {
+            flag = abandoned_planet
+            days = 10
+        }
+
+        from = {
+            every_owned_planet = {
+                limit = {
+                    NOT = {
+                        has_planet_flag = abandoned_planet
+                    }
+                }
+            }
+        }
+    }
+
+    ai_weight = {
+        weight = 0
+    }
+}
+
+keabandon_nuke = {
+    owned_planets_only = yes
+
+    potential = {
+        from = {
+            is_homicidal = yes
+        }
+    }
+    
+    allow = {
+        NOT = {
+            is_original_owner = from
+        }
+        
+        count_owned_pop_amount = {
+            count > 2500
+            limit = {
+                has_living_standard = {
+                    type = living_standard_none
+                }
+            }
+        }
+    }
+
+    enactment_time = 540
+
+    resources = {
+        cost = {
+            alloys = 1500
+        }
+
+        cost = {
+            volatile_motes = 10
+            energy = 50
+            mult = value:keabandon_planet_size_squared
+        }
+    }
+
+    on_queued = {
+        add_modifier = {
+            modifier = keabandon_do_not_enter
+        }
+    }
+
+    on_unqueued = {
+        remove_modifier = keabandon_do_not_enter
+    }
+
+    effect = {
+        destroy_colony = yes
+
+        hidden_effect = {
+            remove_modifier = keabandon_do_not_enter
+        }
+        
+        random_list = {
+            90 = {
+                change_pc = pc_nuked
+            }
+            10 = {
+                change_pc = pc_broken
+            }
+        }
+
+        from = {
+            every_owned_planet = {
+                add_modifier = {
+                    modifier = keabandon_severed_reverberation
+                    years = 5
+                }
+            }
+        }
+    }
+}
+
+keabandon_resettle = {
+    
+}

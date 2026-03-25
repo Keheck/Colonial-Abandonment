@@ -1,0 +1,35 @@
+﻿l_english:
+  policy_keabandon_policy: "Abandonment Method"
+  policy_keabandon_policy_desc: "How do we abandon established colonies? Actual, instant abandonment? Or slow resettlement? This answers that complicated question"
+  keabandon_policy_none: "No Abandonment"
+  keabandon_none_name: "$keabandon_policy_none$"
+  keabandon_policy_none_desc: "We will not abandon our colonies"
+
+  keabandon_policy_sever: "Sever Drones"
+  keabandon_sever_name: "$keabandon_policy_sever$"
+  keabandon_policy_sever_desc: "The consciousness will sever the connection with its drones."
+
+  keabandon_policy_abandon: "Abandon Colonies"
+  keabandon_abandon_name: "$keabandon_policy_abandon$"
+  keabandon_policy_abandon_desc: "Sacrifices must be made for our empire to prosper. Resettling our population is too much of a hassle. We will fully cut them off from our empire should we deem a colony no longer needed."
+
+  keabandon_policy_resettle: "Resettle Population"
+  keabandon_resettle_name: "$keabandon_policy_resettle$"
+  keabandon_policy_resettle_desc: "We will resettle our population."
+
+  keabandon_decision_sever: "Sever Drone Connection"
+  keabandon_decision_sever_desc: "We will sever the connection to our drones. While this is the fastest way to abandon this planet, it will reverberate through all our other drones and increase their deviancy"
+
+  keabandon_severed_reverberation: "Reverberation"
+  keabandon_severed_reverberation_desc: "Millions of voices silenced in an instant. The cerebral backlash will be felt for years within our drones."
+
+  keabandon_nuke: "Nuke this world"
+  keabandon_nuke_desc: "We will use a substantial amount of our motes, alloys and energy to destroy everything on this planet. This is far quicker than slowly processing these vile xenos."
+
+  keabandon_do_not_enter: "Abandonment in process"
+  keabandon_do_not_enter_desc: "We are in the process of abandoning this planet. Nobody shall enter this planet."
+
+  keabandon_resettle_situation: "Abandoning [Target.GetName]"
+  keabandon_resettle_situation_desc: "[Target.GetName] no longer suits our empire's goals. We will move our citizens to fill more useful jobs on our other colonies."
+  keabandon_resettle_situation_type: "Colony Abandonment"
+  keabandon_resettle_situation_monthly_change_tooltip: "Each month a select group of citizens will be moved to one of our other planets, preferrably those with open job positions."

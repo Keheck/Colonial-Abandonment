@@ -1,0 +1,6 @@
+keabandon_resettle_situation = {
+	category = neutral
+	monthly_progress = {
+		
+	}
+}

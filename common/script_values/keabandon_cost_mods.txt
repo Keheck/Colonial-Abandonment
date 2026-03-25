@@ -1,0 +1,4 @@
+keabandon_planet_size_squared = {
+	add = trigger:planet_size
+	square = yes
+}
